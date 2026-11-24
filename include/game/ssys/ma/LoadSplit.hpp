@@ -8,6 +8,7 @@ namespace ssys { namespace ma
     class LoadSplit
     {
         public:
+        LoadSplit();
         virtual ~LoadSplit();
 
         bool Read(const sead::SafeStringBase<char>& path, sead::Heap* heap, unsigned long alignment, unsigned long splitSize);

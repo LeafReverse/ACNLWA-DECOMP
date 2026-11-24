@@ -560,7 +560,13 @@ game/Runtime/Runtime_00120120.cpp:
 	.text        start:0x00120120 end:0x001201B4
 
 game/Garden/Application/Application_001201BC.cpp:
-	.text        start:0x001201BC end:0x00120864
+	.text        start:0x001201BC end:0x001207FC
+
+game/ssys/ma/lyt/ArcResAccReader.cpp:
+	.text        start:0x001207FC end:0x00120864
+	.text        start:0x00566D3C end:0x00566DB8
+	.text        start:0x00566E04 end:0x00566E7C
+	.text        start:0x00566E8C end:0x00566F70
 
 game/ssys/ma/Allocator.cpp:
 	.text        start:0x00120864 end:0x00120878
@@ -6190,20 +6196,14 @@ game/ssys/ma/lyt/DummyLayout.cpp:
 game/ssys/ma/lyt/DummyLayout/DummyLayout_00566D18.cpp:
 	.text        start:0x00566D18 end:0x00566D20
 
-game/ssys/ma/lyt/ArcResAccReader.cpp:
+game/ssys/ma/lyt/ArcResAccReader/ArcResAccReader_00566D20.cpp:
 	.text        start:0x00566D20 end:0x00566D3C
 	.text        start:0x00566DF4 end:0x00566E04
 	.text        start:0x00566E7C end:0x00566E8C
-	.text        start:0x00566F48 end:0x00566F70
 
-game/ssys/ma/lyt/DummyLayout/DummyLayout_00566D3C.cpp:
-	.text        start:0x00566D3C end:0x00566DF4
-
-game/ssys/ma/lyt/DummyLayout/DummyLayout_00566E04.cpp:
-	.text        start:0x00566E04 end:0x00566E7C
-
-game/ssys/ma/lyt/DummyLayout/DummyLayout_00566E8C.cpp:
-	.text        start:0x00566E8C end:0x00566F40
+game/ssys/ma/lyt/ArcResAcc.cpp:
+	.text        start:0x00566DB8 end:0x00566DF4
+	.text        start:0x00568934 end:0x00568B9C
 
 nw/lyt/TextAreaEx/TextAreaEx_00566F78.cpp:
 	.text        start:0x00566F78 end:0x00567160
@@ -6221,9 +6221,6 @@ game/ssys/ma/lyt/Animation/Animation_00568634.cpp:
 
 game/ssys/ma/lyt/Layout/Layout_00568634.cpp:
 	.text        start:0x00568634 end:0x0056863C
-
-game/ssys/ma/lyt/ArcResAcc.cpp:
-	.text        start:0x00568934 end:0x00568B9C
 
 game/SystemTask/SystemTask_00568BD0.cpp:
 	.text        start:0x00568BD0 end:0x00568DA8
