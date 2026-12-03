@@ -46,6 +46,19 @@ nw::lyt::TextBox* ssys::ma::lyt::Layout::FindTextBox(const char* name)
     return nw::ut::DynamicCast<nw::lyt::TextBox>(FindPane(name));
 }
 
+nw::lyt::AnimTransform* ssys::ma::lyt::Layout::CreateAnimTransform(const void* animResBuf, nw::lyt::ResourceAccessor* resAcc)
+{
+    nw::lyt::Layout* target = &layout;
+    nw::lyt::AnimTransform* transform = target->nw::lyt::Layout::CreateAnimTransform(animResBuf, resAcc);
+    if(transform)
+    {
+        nw::ut::LinkList& transforms = target->GetAnimTransformList();
+        transforms.erase(transform->GetLink());
+    }
+
+    return transform;
+}
+
 void ssys::ma::lyt::Layout::UnbindAnimation(Animation* animation)
 {
     animation->isBound = false;
