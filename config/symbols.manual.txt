@@ -87,6 +87,7 @@ _ZN4ssys2ma3lyt6Layout11FindPictureEPKc = .text:0x00567A7C; // type:function siz
 _ZN4ssys2ma3lyt6Layout11FindTextBoxEPKc = .text:0x00567AD8; // type:function size:0x58 mode:arm
 _ZN4ssys2ma3lyt6Layout19CreateAnimTransformEPKvPN2nw3lyt16ResourceAccessorE = .text:0x00567B90; // type:function size:0x2C mode:arm
 _ZN4ssys2ma3lyt6Layout15UnbindAnimationEPNS1_9AnimationE = .text:0x00568478; // type:function size:0x14 mode:arm
+_ZN4ssys2ma3lyt9Animation7ReleaseEv = .text:0x00568520; // type:function size:0x40 mode:arm
 _ZN4ssys2ma3lyt9FrameCtrl6UpdateEv = .text:0x0056859C; // type:function size:0x98 mode:arm
 sub_568614 = .text:0x00568614; // type:label size:0x0
 _ZN4ssys2ma3lyt9Animation10InitializeEPKcPKNS1_15ResAccInterfaceE = .text:0x0056863C; // type:function size:0x170 mode:arm
