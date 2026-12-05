@@ -22,6 +22,7 @@ namespace ssys { namespace ma { namespace lyt
         void Init(float count, float increase, float start, bool isOneShot);
         void SetAnimTransform(nw::lyt::AnimTransform* transform);
         void Update();
+        void SetEndFrame();
 
         void ApplyFrame(float value)
         {
