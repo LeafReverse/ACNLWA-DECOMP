@@ -83,6 +83,7 @@ _ZN4ssys2ma3lyt23ArcResourceAccessorVRAMD1Ev = .text:0x00567594; // type:functio
 _ZN4ssys2ma3lyt6Layout13BindAnimationEPNS1_9AnimationEPKN2nw3lyt5GroupEb = .text:0x00567688; // type:function size:0x58 mode:arm
 _ZN4ssys2ma3lyt6Layout8FindPaneEPKc = .text:0x005677E4; // type:function size:0x14 mode:arm
 _ZN4ssys2ma3lyt6Layout15UnbindAnimationEPNS1_9AnimationEPKN2nw3lyt5GroupEb = .text:0x005679DC; // type:function size:0x54 mode:arm
+_ZN4ssys2ma3lyt6Layout15SetGroupVisibleEPKcb = .text:0x00567A30; // type:function size:0x4C mode:arm
 _ZN4ssys2ma3lyt6Layout11FindPictureEPKc = .text:0x00567A7C; // type:function size:0x58 mode:arm
 _ZN4ssys2ma3lyt6Layout11FindTextBoxEPKc = .text:0x00567AD8; // type:function size:0x58 mode:arm
 _ZN4ssys2ma3lyt6Layout19CreateAnimTransformEPKvPN2nw3lyt16ResourceAccessorE = .text:0x00567B90; // type:function size:0x2C mode:arm

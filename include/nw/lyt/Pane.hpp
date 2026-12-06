@@ -25,6 +25,20 @@ namespace nw { namespace lyt
         virtual void vfunc_14();
         virtual void BindAnimation(AnimTransform* animTransform, bool recursive = true, bool disable = false);
         virtual void UnbindAnimation(AnimTransform* animTransform, bool recursive = true);
+
+        void SetVisible(bool visible)
+        {
+            flag = (flag & static_cast<unsigned char>(~FLAG_VISIBLE)) | visible;
+        }
+
+        private:
+        enum Flag
+        {
+            FLAG_VISIBLE = 1 << 0
+        };
+
+        unsigned char unk4[0xB3];
+        unsigned char flag;
     };
 
     class TextBox : public Pane
