@@ -19,6 +19,7 @@ namespace ssys { namespace ma { namespace lyt
         nw::lyt::Group* FindGroup(const char* name);
         nw::lyt::Picture* FindPicture(const char* name);
         nw::lyt::TextBox* FindTextBox(const char* name);
+        nw::lyt::Bounding* FindBounding(const char* name);
         nw::lyt::AnimTransform* CreateAnimTransform(const void* animResBuf, nw::lyt::ResourceAccessor* resAcc);
         void SetGroupVisible(const char* name, bool visible);
 

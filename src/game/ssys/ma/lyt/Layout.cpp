@@ -60,6 +60,11 @@ nw::lyt::TextBox* ssys::ma::lyt::Layout::FindTextBox(const char* name)
     return nw::ut::DynamicCast<nw::lyt::TextBox>(FindPane(name));
 }
 
+nw::lyt::Bounding* ssys::ma::lyt::Layout::FindBounding(const char* name)
+{
+    return nw::ut::DynamicCast<nw::lyt::Bounding>(FindPane(name));
+}
+
 nw::lyt::AnimTransform* ssys::ma::lyt::Layout::CreateAnimTransform(const void* animResBuf, nw::lyt::ResourceAccessor* resAcc)
 {
     nw::lyt::Layout* target = &layout;

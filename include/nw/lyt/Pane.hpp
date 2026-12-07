@@ -52,4 +52,10 @@ namespace nw { namespace lyt
         public:
         static const ut::internal::RuntimeTypeInfo typeInfo;
     };
+
+    class Bounding : public Pane
+    {
+        public:
+        static const ut::internal::RuntimeTypeInfo typeInfo;
+    };
 }}
