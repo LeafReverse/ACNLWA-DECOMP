@@ -18,6 +18,8 @@ namespace ssys { namespace st
         virtual ~List();
 
         void Erase(ListNode* node);
+        void PushBack(ListNode* node);
+        void InsertBefore(ListNode* position, ListNode* node);
 
         protected:
         ListNode* head;
