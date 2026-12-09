@@ -15,7 +15,9 @@ namespace ssys { namespace st
     {
         public:
         List();
-        virtual ~List();
+        virtual ~List()
+        {
+        }
 
         void Erase(ListNode* node);
         void PushBack(ListNode* node);

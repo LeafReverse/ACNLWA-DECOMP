@@ -9,7 +9,10 @@ namespace ssys { namespace ma { namespace lyt
         public:
         virtual ~Base2D();
 
-        unsigned char GetPriority() const { return priority; }
+        unsigned char GetPriority() const
+        {
+            return priority;
+        }
 
         private:
         unsigned char priority;

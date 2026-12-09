@@ -2,6 +2,10 @@
 #include <game/ssys/ma/lyt/Base2D.hpp>
 
 #pragma arm
+ssys::ma::lyt::LayoutList::~LayoutList()
+{
+}
+
 void ssys::ma::lyt::LayoutList::Insert(Base2D* layout)
 {
     for(st::ListNode* node = head; node; node = node->next)
