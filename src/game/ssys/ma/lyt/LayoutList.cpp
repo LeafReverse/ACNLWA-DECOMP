@@ -18,3 +18,8 @@ void ssys::ma::lyt::LayoutList::Insert(Base2D* layout)
 
     PushBack(layout);
 }
+
+void ssys::ma::lyt::LayoutList::vfunc_2()
+{
+    for(st::ListNode* node = head; node; node = node->next) static_cast<Base2D*>(node)->vfunc_5();
+}

@@ -10,6 +10,7 @@ namespace ssys { namespace ma { namespace lyt
     {
         public:
         virtual ~LayoutList();
+        virtual void vfunc_2();
 
         void Insert(Base2D* layout);
     };
