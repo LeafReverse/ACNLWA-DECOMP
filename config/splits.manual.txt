@@ -24,7 +24,7 @@ game/ssys/ma/lyt/DummyLayout.cpp:
 	.text        start:0x00566BE4 end:0x00566D18
 
 game/ssys/ma/lyt/LayoutList.cpp:
-	.text        start:0x00566AA0 end:0x00566B10
+	.text        start:0x00566A68 end:0x00566B10
 
 game/ssys/ma/lyt/ArcResAccReader.cpp:
 	.text        start:0x001207FC end:0x00120864

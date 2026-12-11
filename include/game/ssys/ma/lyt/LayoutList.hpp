@@ -13,5 +13,6 @@ namespace ssys { namespace ma { namespace lyt
         virtual void vfunc_2();
 
         void Insert(Base2D* layout);
+        void Draw(unsigned int screen);
     };
 }}}

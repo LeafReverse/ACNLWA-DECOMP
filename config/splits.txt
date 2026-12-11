@@ -6183,10 +6183,10 @@ game/ssys/ma/VramExpHeap.cpp:
 	.text        start:0x00565958 end:0x00566004
 
 game/SystemTask/SystemTask_00566014.cpp:
-	.text        start:0x00566014 end:0x00566AA0
+	.text        start:0x00566014 end:0x00566A68
 
 game/ssys/ma/lyt/LayoutList.cpp:
-	.text        start:0x00566AA0 end:0x00566B10
+	.text        start:0x00566A68 end:0x00566B10
 
 game/ssys/ma/lyt/TexBufList.cpp:
 	.text        start:0x00566B10 end:0x00566BE0
