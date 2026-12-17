@@ -680,6 +680,7 @@ game/ssys/ma/lyt/Layout.cpp:
 
 game/ssys/ma/lyt/LayoutMgr.cpp:
 	.text        start:0x001323E0 end:0x001323F0
+	.text        start:0x00566A30 end:0x00566A68
 	.text        start:0x00568DA8 end:0x00568DB8
 	.text        start:0x00568E1C end:0x00568E2C
 	.text        start:0x00568EC4 end:0x00568EE8
@@ -6183,7 +6184,7 @@ game/ssys/ma/VramExpHeap.cpp:
 	.text        start:0x00565958 end:0x00566004
 
 game/SystemTask/SystemTask_00566014.cpp:
-	.text        start:0x00566014 end:0x00566A68
+	.text        start:0x00566014 end:0x00566A30
 
 game/ssys/ma/lyt/LayoutList.cpp:
 	.text        start:0x00566A68 end:0x00566B10

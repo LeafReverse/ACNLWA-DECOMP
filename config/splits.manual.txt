@@ -48,6 +48,7 @@ game/ssys/ma/Allocator.cpp:
 
 game/ssys/ma/lyt/LayoutMgr.cpp:
 	.text        start:0x001323E0 end:0x001323F0
+	.text        start:0x00566A30 end:0x00566A68
 	.text        start:0x00568DA8 end:0x00568DB8
 	.text        start:0x00568E1C end:0x00568E2C
 	.text        start:0x00568EC4 end:0x00568EE8
