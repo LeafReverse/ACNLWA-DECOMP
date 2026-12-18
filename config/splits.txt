@@ -683,7 +683,7 @@ game/ssys/ma/lyt/LayoutMgr.cpp:
 	.text        start:0x00566A30 end:0x00566A68
 	.text        start:0x00568DA8 end:0x00568DB8
 	.text        start:0x00568E1C end:0x00568E2C
-	.text        start:0x00568EC4 end:0x00568EE8
+	.text        start:0x00568EC4 end:0x00568F14
 	.text        start:0x005691A4 end:0x00569778
 
 game/Garden/Application/Application_001323F0.cpp:
@@ -6233,8 +6233,8 @@ game/SystemTask/SystemTask_00568DB8.cpp:
 game/SystemTask/SystemTask_00568E2C.cpp:
 	.text        start:0x00568E2C end:0x00568EC4
 
-game/SystemTask/SystemTask_00568EE8.cpp:
-	.text        start:0x00568EE8 end:0x005691A0
+game/SystemTask/SystemTask_00568F14.cpp:
+	.text        start:0x00568F14 end:0x005691A0
 
 game/SystemTask/SystemTask_005697B4.cpp:
 	.text        start:0x005697B4 end:0x00569DFC

@@ -22,6 +22,7 @@ namespace ssys { namespace st
         void Erase(ListNode* node);
         void PushBack(ListNode* node);
         void InsertBefore(ListNode* position, ListNode* node);
+        void Clear();
 
         protected:
         ListNode* head;

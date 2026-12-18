@@ -51,7 +51,7 @@ game/ssys/ma/lyt/LayoutMgr.cpp:
 	.text        start:0x00566A30 end:0x00566A68
 	.text        start:0x00568DA8 end:0x00568DB8
 	.text        start:0x00568E1C end:0x00568E2C
-	.text        start:0x00568EC4 end:0x00568EE8
+	.text        start:0x00568EC4 end:0x00568F14
 	.text        start:0x005691A4 end:0x00569778
 
 game/netgame/NetGameMgr.cpp:

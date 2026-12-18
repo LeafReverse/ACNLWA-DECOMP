@@ -35,3 +35,10 @@ void ssys::ma::lyt::LayoutMgr::DrawUpperLeft()
     DrawBegin(400, 240);
     upperLayouts.Draw(LayoutList::SCREEN_UPPER_LEFT);
 }
+
+void ssys::ma::lyt::LayoutMgr::DrawUpperRight()
+{
+    DrawBegin(400, 240);
+    upperLayouts.Draw(LayoutList::SCREEN_UPPER_RIGHT);
+    upperLayouts.Clear();
+}
