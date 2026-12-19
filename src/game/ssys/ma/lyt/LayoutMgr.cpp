@@ -42,3 +42,11 @@ void ssys::ma::lyt::LayoutMgr::DrawUpperRight()
     upperLayouts.Draw(LayoutList::SCREEN_UPPER_RIGHT);
     upperLayouts.Clear();
 }
+
+void ssys::ma::lyt::LayoutMgr::DrawLower()
+{
+    lowerLayouts.Update();
+    DrawBegin(320, 240);
+    lowerLayouts.Draw(LayoutList::SCREEN_LOWER);
+    lowerLayouts.Clear();
+}

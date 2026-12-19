@@ -19,6 +19,7 @@ namespace ssys { namespace ma { namespace lyt
         void DrawBegin(unsigned long width, unsigned long height);
         void DrawUpperLeft();
         void DrawUpperRight();
+        void DrawLower();
 
         private:
         friend Allocator* GetAllocator();

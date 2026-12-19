@@ -23,6 +23,7 @@ namespace ssys { namespace ma { namespace lyt
         enum Screen
         {
             SCREEN_UPPER_LEFT = 0x400,
+            SCREEN_LOWER = 0x401,
             SCREEN_UPPER_RIGHT = 0x410
         };
     };
