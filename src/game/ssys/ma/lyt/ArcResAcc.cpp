@@ -1,4 +1,5 @@
 #include <game/ssys/ma/lyt/ArcResAcc.hpp>
+#include <game/ssys/ma/lyt/ArcResAccReader.hpp>
 #include <sead/prim/SafeString.hpp>
 
 #pragma arm
@@ -13,6 +14,13 @@ bool ssys::ma::lyt::ArcResAcc::SetData(const void* archive, const char* rootDir)
     data = archive;
 
     return accessor.Attach(const_cast<void*>(archive), rootDir);
+}
+
+bool ssys::ma::lyt::ArcResAcc::SetData(const ArcResAccReader& reader)
+{
+    const void* archive = reader.GetLoadedData();
+
+    return Attach(archive, ".");
 }
 
 bool ssys::ma::lyt::ArcResAcc::LoadAllTextures()

@@ -14,6 +14,7 @@ namespace ssys { namespace ma { namespace lyt
         virtual ~Animation();
 
         bool Initialize(const char* name, const ResAccInterface* resAcc);
+        void Release();
 
         private:
         friend class Layout;

@@ -5,6 +5,8 @@
 
 namespace ssys { namespace ma { namespace lyt
 {
+    class ArcResAccReader;
+
     class ResAccInterface
     {
         public:
@@ -44,7 +46,19 @@ namespace ssys { namespace ma { namespace lyt
         virtual ~ArcResAcc();
 
         bool SetData(const void* archive, const char* rootDir);
+        bool SetData(const ArcResAccReader& reader);
         bool LoadAllTextures();
+
+        bool Attach(const void* archive, const char* rootDir)
+        {
+            if(!data)
+            {
+                data = archive;
+                if(accessor.Attach(const_cast<void*>(archive), rootDir)) return true;
+            }
+
+            return false;
+        }
 
         private:
         ArcResourceAccessorVRAM accessor;

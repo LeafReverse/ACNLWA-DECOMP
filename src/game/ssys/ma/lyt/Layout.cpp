@@ -36,6 +36,20 @@ void ssys::ma::lyt::Layout::UnbindAnimation(Animation* animation, const nw::lyt:
     while(it != panes->GetEndIter());
 }
 
+void ssys::ma::lyt::Layout::SetGroupVisible(const char* name, bool visible)
+{
+    const nw::ut::LinkList* panes = &layout.GetGroupContainer()->FindGroupByName(name)->GetPaneList();
+    nw::ut::LinkList::ConstIterator it = panes->GetBeginIter();
+    if(it == panes->GetEndIter()) return;
+
+    do
+    {
+        static_cast<const nw::lyt::PaneLink&>(*it).target->SetVisible(visible);
+        ++it;
+    }
+    while(it != panes->GetEndIter());
+}
+
 nw::lyt::Picture* ssys::ma::lyt::Layout::FindPicture(const char* name)
 {
     return nw::ut::DynamicCast<nw::lyt::Picture>(FindPane(name));
@@ -44,6 +58,24 @@ nw::lyt::Picture* ssys::ma::lyt::Layout::FindPicture(const char* name)
 nw::lyt::TextBox* ssys::ma::lyt::Layout::FindTextBox(const char* name)
 {
     return nw::ut::DynamicCast<nw::lyt::TextBox>(FindPane(name));
+}
+
+nw::lyt::Bounding* ssys::ma::lyt::Layout::FindBounding(const char* name)
+{
+    return nw::ut::DynamicCast<nw::lyt::Bounding>(FindPane(name));
+}
+
+nw::lyt::AnimTransform* ssys::ma::lyt::Layout::CreateAnimTransform(const void* animResBuf, nw::lyt::ResourceAccessor* resAcc)
+{
+    nw::lyt::Layout* target = &layout;
+    nw::lyt::AnimTransform* transform = target->nw::lyt::Layout::CreateAnimTransform(animResBuf, resAcc);
+    if(transform)
+    {
+        nw::ut::LinkList& transforms = target->GetAnimTransformList();
+        transforms.erase(transform->GetLink());
+    }
+
+    return transform;
 }
 
 void ssys::ma::lyt::Layout::UnbindAnimation(Animation* animation)

@@ -11,26 +11,12 @@ ssys::ma::lyt::Animation::Animation() : isBound(0), entryCount(0), entries(0), i
 
 ssys::ma::lyt::Animation::~Animation()
 {
-    Animation* self = this;
-    if(!self->animTransform) return;
-
-    animTransform->~AnimTransform();
-    nw::lyt::Layout::FreeMemory(animTransform);
-    animTransform = 0;
-    delete[] entries;
-    entries = 0;
+    Release();
 }
 
 bool ssys::ma::lyt::Animation::Initialize(const char* name, const ResAccInterface* resAcc)
 {
-    if(animTransform)
-    {
-        animTransform->~AnimTransform();
-        nw::lyt::Layout::FreeMemory(animTransform);
-        animTransform = 0;
-        delete[] entries;
-        entries = 0;
-    }
+    Release();
 
     static DummyLayout s_DummyLayout;
 
@@ -47,4 +33,15 @@ bool ssys::ma::lyt::Animation::Initialize(const char* name, const ResAccInterfac
     SetAnimTransform(transform);
 
     return true;
+}
+
+void ssys::ma::lyt::Animation::Release()
+{
+    if(!animTransform) return;
+
+    animTransform->~AnimTransform();
+    nw::lyt::Layout::FreeMemory(animTransform);
+    animTransform = 0;
+    delete[] entries;
+    entries = 0;
 }

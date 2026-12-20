@@ -29,6 +29,14 @@ void ssys::ma::lyt::FrameCtrl::Update()
     ApplyFrame(next);
 }
 
+void ssys::ma::lyt::FrameCtrl::SetEndFrame()
+{
+    SetFrame(frameCount - 1.0f);
+    if(!animTransform) return;
+
+    animTransform->SetFrame(frame);
+}
+
 void ssys::ma::lyt::FrameCtrl::SetAnimTransform(nw::lyt::AnimTransform* transform)
 {
     animTransform = transform;

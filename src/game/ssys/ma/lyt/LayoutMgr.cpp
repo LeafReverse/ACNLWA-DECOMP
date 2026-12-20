@@ -28,3 +28,25 @@ void ssys::ma::lyt::LayoutMgr::Register(Base2D* layout, bool isLower)
             break;
     }
 }
+
+void ssys::ma::lyt::LayoutMgr::DrawUpperLeft()
+{
+    upperLayouts.Update();
+    DrawBegin(400, 240);
+    upperLayouts.Draw(LayoutList::SCREEN_UPPER_LEFT);
+}
+
+void ssys::ma::lyt::LayoutMgr::DrawUpperRight()
+{
+    DrawBegin(400, 240);
+    upperLayouts.Draw(LayoutList::SCREEN_UPPER_RIGHT);
+    upperLayouts.Clear();
+}
+
+void ssys::ma::lyt::LayoutMgr::DrawLower()
+{
+    lowerLayouts.Update();
+    DrawBegin(320, 240);
+    lowerLayouts.Draw(LayoutList::SCREEN_LOWER);
+    lowerLayouts.Clear();
+}

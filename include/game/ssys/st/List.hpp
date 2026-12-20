@@ -15,9 +15,14 @@ namespace ssys { namespace st
     {
         public:
         List();
-        virtual ~List();
+        virtual ~List()
+        {
+        }
 
         void Erase(ListNode* node);
+        void PushBack(ListNode* node);
+        void InsertBefore(ListNode* position, ListNode* node);
+        void Clear();
 
         protected:
         ListNode* head;

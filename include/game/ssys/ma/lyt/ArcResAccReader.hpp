@@ -11,6 +11,8 @@ namespace ssys { namespace ma { namespace lyt
         ArcResAccReader();
         virtual ~ArcResAccReader();
 
+        const void* GetLoadedData() const { return loader.GetData(); }
+
         bool ReadArc(const char* name);
         bool ReadArc(const char* name, unsigned long alignment, unsigned long splitSize);
         bool ReadArc(const char* name, sead::Heap* heap);
